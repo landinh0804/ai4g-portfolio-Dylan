@@ -1,53 +1,56 @@
 # Learning Goal 1
 
 **Title:**
-Explain a machine learning model myself
+Code a robot with AI (Pepper and Chat Buddy)
 
-*Draft written on 26 Nov 2026 with help from an AI assistant (Claude). I changed it to fit my own situation. It is not valid until my supervisor approves it.*
+*Draft of 26 Nov 2026. The idea is mine; an AI assistant (Claude) helped with structure and wording. Not valid until my supervisor approves it.*
 
 ---
 
 ## 1. What will you achieve?
 
-By Friday 8 January 2027 I train a simple classifier (logistic regression and a random forest, in scikit-learn) on a dataset from our group project and explain every step in a notebook, in my own words. The notebook shows the train and test split, how I measured the models, a confusion matrix, and ten wrong predictions that I explain one by one.
+**Starting level:** I have made apps with AI tools, but I have never programmed a robot and I cannot yet explain all the code those tools wrote.
+
+By 15 January 2027 a Chat Buddy AI chat works as a web page, and Pepper speaks its answers. I keep the AI part separate from the Pepper part, so the AI part could connect to another robot. If Pepper cannot be connected, I show the web chat, my Pepper test in the virtual robot, and an explanation of what blocked the connection.
 
 **I will be finished when:**
-A classmate who did not see my work can read my notebook and say what each step does, and I can answer five questions about it in a meeting with my supervisor without looking at my notes.
+I can explain how the parts work and connect, and I can make a change my supervisor asks for.
 
 ---
 
 ## 2. Why do you want to achieve it?
 
-My starting point is not good. In Hackathon 5 I got a zero, because I could not explain my setup and the work looked AI generated. In the redo I got the code to run, but a lot of the thinking was done with help. I want to be able to sit in front of a model and explain what it does and where it fails, because that is what the group project rubric asks for under Explainability, and it is what I will need in any AI job.
+I want to be able to code robots with AI and turn my ideas into tools that people can use. I want to get so good at vibe coding that I can build a usable tool from my own idea, and understand what I built.
 
 ---
 
 ## 3. How will you achieve it?
 
-1. Choose the dataset with my group and my supervisor. Write down what each column means and what the model has to predict.
-2. Read the scikit-learn pages on train and test split, cross-validation and the confusion matrix. Write five sentences in my own words about each.
-3. Build the notebook step by step. Under every code cell I write what it does and why, before I run it. I only use AI to ask a question, and I note it in my log.
-4. Look at the wrong predictions, pick ten, and write a short reason for each (for example missing data or a case the model never saw).
-5. Explain the notebook to a classmate. Write down every question I could not answer and fix those parts.
-6. Answer five questions from my supervisor without notes.
+1. Learn Choregraphe and make Pepper speak and move in the virtual robot.
+2. Compare two AI services (cost, languages, speed, privacy) and choose one, writing down why.
+3. Vibe code the web chat, and write down my prompts, my mistakes and what I changed myself.
+4. Connect the web chat to Pepper, so that Pepper speaks the answers.
+5. Keep earlier and later versions on GitHub and a short learning log every week.
+6. Explain the code to my supervisor and make a change when asked.
 
 ---
 
 ## 4. Who or what do you need?
 
 **People:**
-My supervisor, for approval of the dataset and for the five-question meeting. One classmate outside my group, to read the notebook and ask questions.
+My supervisor Bob, for approval and feedback. Arianne, for access to Pepper. The intern working on a similar project, for advice. My group, to agree which part is mine.
 
 **Tools & software:**
-Python, pandas, scikit-learn, Jupyter or Google Colab.
+Pepper, Choregraphe, Claude Code or Lovable, an AI service with a free tier, GitHub.
 
 **Data & resources:**
-The dataset of our group project. If the project has no suitable data in time, I use the UCI "Default of Credit Card Clients" dataset (30,000 clients, CC BY 4.0), which I already know from Hackathon 5.
+Pepper and Choregraphe documentation, our group project plan.
 
 **Possible obstacles, and what I will do about them:**
-- Our project might not have data in time. I then switch to the credit card dataset, with my supervisor's permission.
-- I might understand the code but not the maths. I will ask my supervisor which level of explanation is enough.
-- The Christmas break stops the work for two weeks. I plan the hard part (the notebook) before the break.
+- I might only reach Pepper on some days. I build and test the web chat without the robot, and plan Pepper days early.
+- Connecting the AI to Pepper may be hard because its software is old. I ask the intern first, and if it still fails I use the backup in section 1.
+- An AI service can cost money or be offline. I choose a free tier and add a fixed reply for when it fails.
+- Group work does not count as my evidence. I keep my own commits and log.
 
 ---
 
@@ -55,35 +58,34 @@ The dataset of our group project. If the project has no suitable data in time, I
 
 **Start date:** Monday 30 November 2026 (after approval)
 
-**Target completion date:** Friday 15 January 2027 (report due Monday 18 January)
+**Target completion date:** Friday 15 January 2027 (report and video due Monday 18 January)
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 | Dataset chosen and approved, column meanings written down | 11 Dec 2026 |
-| 2 | Notebook with two models and my own explanation under every cell | 18 Dec 2026 |
-| 3 | Confusion matrix and ten wrong predictions explained | 8 Jan 2027 |
-| 4 | Explained to a classmate, five supervisor questions answered, gaps fixed | 15 Jan 2027 |
+| 1 | Pepper basics work in Choregraphe | 11 Dec 2026 |
+| 2 | Web chat with AI works | 18 Dec 2026 |
+| 3 | Pepper speaks the answers, or the blocker is written down | 8 Jan 2027 |
+| 4 | Explaining test with a requested change | 15 Jan 2027 |
 
 ### Gantt chart
 
 ```mermaid
 gantt
-    title Learning Goal 1 - Explain a model myself
+    title Learning Goal 1 - Code a robot with AI
     dateFormat YYYY-MM-DD
     axisFormat %b %d
 
-    section Prepare
-    Choose dataset, write column meanings   :a1, 2026-11-30, 12d
-    Read scikit-learn pages, write notes    :a2, 2026-12-07, 7d
+    section Learn
+    Choregraphe and virtual robot           :a1, 2026-11-30, 12d
+    Compare AI services and choose          :a2, 2026-12-07, 5d
 
     section Build
-    Notebook with two models, own text      :b1, 2026-12-14, 5d
-    Confusion matrix and 10 wrong cases     :b2, 2027-01-04, 5d
+    Web chat with AI                        :b1, 2026-12-09, 10d
+    Connect to Pepper                       :b2, 2027-01-04, 5d
 
-    section Check
-    Explain to classmate and supervisor     :c1, 2027-01-11, 4d
-    Fix gaps, write report part             :c2, 2027-01-14, 4d
-    Report due                              :milestone, m1, 2027-01-18, 0d
+    section Finish
+    Explaining test and fixes               :c1, 2027-01-11, 5d
+    Report and video due                    :milestone, m1, 2027-01-18, 0d
 ```
 
 ---
@@ -92,4 +94,4 @@ gantt
 
 | Date | What I did | Where I am now |
 |---|---|---|
-| 2026-11-26 | Read the Term 2 rules and wrote this plan draft with help from an AI assistant | Plan is ready to discuss with my supervisor |
+| 2026-11-26 | Chose this goal and wrote the plan with help from an AI assistant | Plan is ready to discuss with my supervisor |
