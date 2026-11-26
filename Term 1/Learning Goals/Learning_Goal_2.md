@@ -38,7 +38,7 @@ My parent struggles with technology, so I care that everyone can use my tool.
 ## 4. Who or what do you need?
 
 **People:**
-My supervisor, to agree the rules. A classmate, to check my results. My parent, who struggles with technology and agreed to try the tool. My group, for the design of Chat Buddy.
+My supervisor, to agree the rules. A classmate, to check my results. My parent, who struggles with technology and agreed to try the tool. For these tries I can switch the web version to Vietnamese. My group, for the design of Chat Buddy.
 
 **Tools & software:**
 The WCAG guidelines, a contrast checker, the Chat Buddy web page, Pepper.
