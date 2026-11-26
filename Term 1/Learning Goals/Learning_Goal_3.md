@@ -38,7 +38,7 @@ Because I want to help people like my parent.
 ## 4. Who or what do you need?
 
 **People:**
-Five testers, my supervisor, my group and Arianne to help find them. Care home residents only take part with permission from the care home and my supervisor.
+Five testers, one of them my parent, who agreed to take part. My supervisor, my group and Arianne to help find the others. Care home residents only take part with permission from the care home and my supervisor.
 
 **Tools & software:**
 A test script, a notes form, the working Chat Buddy web page or Pepper.
@@ -50,7 +50,7 @@ Our group project plan and the description of the users.
 - I might not be allowed to test with residents. I use stand-ins and care staff and say so in my report.
 - Chat Buddy speaks English first, and many care home residents speak Dutch. I do the English tests with stand-ins and care staff, and test with residents only if the Dutch version works.
 - The tool may not be ready. I test an early version or a sketch.
-- Testers may be too polite. I ask them to think aloud.
+- Testers may be too polite, especially my parent. I ask them to think aloud, watch what they do, and also test with people who do not know me.
 
 ---
 
