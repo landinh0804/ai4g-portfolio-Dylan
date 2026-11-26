@@ -20,7 +20,7 @@ Each of the 10 rules has proof that it is met, and a test with the internet swit
 
 ## 2. Why do you want to achieve it?
 
-I want my tool to be accessible for everyone, not only people who are good with technology. Older people may see or hear less well, and a tool that only works for some people, or only on good days, is not useful to them.
+My parent struggles with technology, so I care that everyone can use my tool.
 
 ---
 

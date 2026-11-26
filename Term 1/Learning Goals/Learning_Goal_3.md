@@ -20,7 +20,7 @@ I have test notes, before and after evidence for the three improvements, and a s
 
 ## 2. Why do you want to achieve it?
 
-I want to help people in their life, and find out if my tool can help more people than I first thought. If it can, I want to improve it further.
+Because I want to help people like my parent.
 
 ---
 

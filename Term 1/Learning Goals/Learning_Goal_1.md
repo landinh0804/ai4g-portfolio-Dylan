@@ -20,7 +20,7 @@ I can explain how the parts work and connect, and I can make a change my supervi
 
 ## 2. Why do you want to achieve it?
 
-I want to be able to code robots with AI and turn my ideas into tools that people can use. I want to get so good at vibe coding that I can build a usable tool from my own idea, and understand what I built.
+I want to vibe code everything and make it work.
 
 ---
 
