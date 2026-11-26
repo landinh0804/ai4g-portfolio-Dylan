@@ -11,7 +11,7 @@ Code a robot with AI (Pepper and Chat Buddy)
 
 **Starting level:** I have made apps with AI tools, but I have never programmed a robot and I cannot yet explain all the code those tools wrote.
 
-By 15 January 2027 a Chat Buddy AI chat works as a web page, and Pepper speaks its answers. I keep the AI part separate from the Pepper part, so the AI part could connect to another robot. If Pepper cannot be connected, I show the web chat, my Pepper test in the virtual robot, and an explanation of what blocked the connection.
+By 15 January 2027 a Chat Buddy AI chat works as a web page, and Pepper speaks its answers. I keep the AI part separate from the Pepper part, so the AI part could connect to another robot. The first version speaks English so we can test it, and I add Dutch after that if there is time. If Pepper cannot be connected, I show the web chat, my Pepper test in the virtual robot, and an explanation of what blocked the connection.
 
 **I will be finished when:**
 I can explain how the parts work and connect, and I can make a change my supervisor asks for.
@@ -47,7 +47,7 @@ Pepper, Choregraphe, Claude Code or Lovable, an AI service with a free tier, Git
 Pepper and Choregraphe documentation, our group project plan.
 
 **Possible obstacles, and what I will do about them:**
-- I might only reach Pepper on some days. I build and test the web chat without the robot, and plan Pepper days early.
+- I can go to Pepper, for example on Tuesdays in Zoetermeer, but not every day. I build and test the web chat without the robot, and plan Pepper days early.
 - Connecting the AI to Pepper may be hard because its software is old. I ask the intern first, and if it still fails I use the backup in section 1.
 - An AI service can cost money or be offline. I choose a free tier and add a fixed reply for when it fails.
 - Group work does not count as my evidence. I keep my own commits and log.
