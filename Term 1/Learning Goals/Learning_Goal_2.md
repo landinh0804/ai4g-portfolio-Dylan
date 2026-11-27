@@ -21,6 +21,8 @@ Each of the 10 rules has proof that it is met, and a test with the internet swit
 ## 2. Why do you want to achieve it?
 
 My parent struggles with technology, so I care that everyone can use my tool.
+toyota 5 why
+
 
 ---
 
