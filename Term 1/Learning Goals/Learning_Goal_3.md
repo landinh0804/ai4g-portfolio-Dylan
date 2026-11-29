@@ -1,9 +1,9 @@
 # Learning Goal 3
 
 **Title:**
-Improve Chat Buddy so it helps more people
+Improve it from user tests so it helps more people
 
-*Draft of 26 Nov 2026. The idea is mine; an AI assistant (Claude) helped with structure and wording. Not valid until my supervisor approves it.*
+*Draft of 29 Nov 2026. The idea is mine; an AI assistant (Claude) helped with structure and wording. Not valid until my supervisor approves it.*
 
 ---
 
@@ -11,7 +11,7 @@ Improve Chat Buddy so it helps more people
 
 **Starting level:** I have never run a user test.
 
-By 15 January 2027 five people from two groups (older people or stand-ins, and care staff) have tried Chat Buddy, and I have made three improvements because of what I saw.
+By 15 January 2027 five people have tried the website, at least two of them nurses or care workers and one of them my parent, and I have made three improvements because of what I saw.
 
 **I will be finished when:**
 I have test notes, before and after evidence for the three improvements, and a short written answer to "who else could this help?"
@@ -31,27 +31,26 @@ Because I want to help people like my parent.
 3. Watch people use it and write down where they get stuck or confused.
 4. Compare possible fixes for each problem and write down why I choose one.
 5. Make three improvements and keep the earlier version.
-6. Test again with the second group and write who else it could help.
+6. Test again and write who else it could help.
 
 ---
 
 ## 4. Who or what do you need?
 
 **People:**
-Five testers, one of them my parent, who agreed to take part. My supervisor, my group and Arianne to help find the others. Care home residents only take part with permission from the care home and my supervisor.
+Five testers: at least two nurses or care workers, and my parent, who agreed to take part. My supervisor, my group and Arianne to help find the others.
 
 **Tools & software:**
-A test script, a notes form, the working Chat Buddy web page or Pepper.
+A test script, a notes form, the website.
 
 **Data & resources:**
 Our group project plan and the description of the users.
 
 **Possible obstacles, and what I will do about them:**
-- I might not be allowed to test with residents. I use stand-ins and care staff and say so in my report.
-- Chat Buddy speaks English first, and many care home residents speak Dutch. I do the English tests with stand-ins and care staff, and test with residents only if the Dutch version works.
-- My parent is more comfortable in Vietnamese. I switch the web version to Vietnamese for that test. Pepper may not speak Vietnamese, so this test is on the web.
-- The tool may not be ready. I test an early version or a sketch.
+- I may not find two nurses. I use nursing students as stand-ins and say so in my report.
 - Testers may be too polite, especially my parent. I ask them to think aloud, watch what they do, and also test with people who do not know me.
+- My parent is more comfortable in Vietnamese. I switch the website to Vietnamese for that test.
+- The website may not be ready. I test an early version or a sketch.
 
 ---
 
@@ -66,7 +65,7 @@ Our group project plan and the description of the users.
 | 1 | Script written and testers found | 11 Dec 2026 |
 | 2 | First tests done with notes | 18 Dec 2026 |
 | 3 | Three improvements made | 8 Jan 2027 |
-| 4 | Second group tested, "who else could this help?" written | 15 Jan 2027 |
+| 4 | Tested again, "who else could this help?" written | 15 Jan 2027 |
 
 ### Gantt chart
 
@@ -84,7 +83,7 @@ gantt
     Compare fixes and improve               :b2, 2027-01-04, 5d
 
     section Grow
-    Test with second group, write result    :c1, 2027-01-11, 5d
+    Test again and write result             :c1, 2027-01-11, 5d
     Report and video due                    :milestone, m1, 2027-01-18, 0d
 ```
 
@@ -94,4 +93,5 @@ gantt
 
 | Date | What I did | Where I am now |
 |---|---|---|
-| 2026-11-26 | Chose this goal and wrote the plan with help from an AI assistant | Plan is ready to discuss with my supervisor |
+| 2026-11-26 | Chose my first learning goals with help from an AI assistant | First draft |
+| 2026-11-29 | Changed this goal to include nurses | Plan is ready to discuss with my supervisor |
