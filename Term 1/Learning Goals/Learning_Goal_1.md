@@ -1,91 +1,90 @@
 # Learning Goal 1
 
 **Title:**
-Build a visual Pepper robot on a website
+A website with Diana, my Pepper robot, for nurses
 
-*Draft of 29 Nov 2026. The idea is mine; an AI assistant (Claude) helped with structure and wording. Not valid until my supervisor approves it.*
+*I got help from AI (Claude) to structure and write this. The idea and reasons are mine. It is not approved yet.*
 
 ---
 
 ## 1. What will you achieve?
 
-**Starting level:** I have made apps with AI tools, but I have never made an animated robot on a website and I cannot yet explain all the code those tools wrote.
+**Starting level:** I made some apps with AI before, but I never put a robot model, voice or camera on a website. I also can't explain all the code yet.
 
-By 15 January 2027 a website that anyone can open shows a visual Pepper. A person can talk to it by typing, it answers with AI, shows the answer as speech and makes at least three simple movements. The first version speaks English, and I add Dutch after that if there is time. If a 3D robot is too hard, I make a 2D one and explain why.
+By 8 January I want a website with Diana (my name for the Pepper robot). It works in English and Dutch, in Chrome on a laptop. Diana talks with AI. She is 3D if I can get or make a model I'm allowed to use, and 2D if not.
 
 **I will be finished when:**
-The website works on a public link, and I can explain how it works and make a change my supervisor asks for.
+
+- the link opens in under 10 seconds on the school Wi-Fi, with nothing to install
+- Diana waves, nods and turns her head, each from its own button (in 3D you can also turn her around)
+- in a quiet room she understands at least 8 of 10 spoken test sentences in English and 8 of 10 in Dutch ("understands" means the text on screen has the same meaning)
+- she starts answering aloud within 5 seconds in at least 9 of 10 tries
+- when the camera sees a face, she says hi within 3 seconds in at least 4 of 5 tries
+- I can type instead of talk, and she gives a fixed reply if the AI does not work
+- there is a one-page guide with at most 5 steps
+- I can explain how the robot model, voice and camera work, and make a change Bob asks for within 30 minutes
 
 ---
 
 ## 2. Why do you want to achieve it?
 
-I want to vibe code everything and make it work.
+We only have one robot and its mic is really bad. I want nurses to get used to Diana first, before anyone else, so we can see what to improve. I also want to learn to make websites, because opening a link is easier than downloading an app and waiting for it to install.
 
 ---
 
 ## 3. How will you achieve it?
 
-1. Look at the real Pepper and write down how it looks, speaks and moves.
-2. Compare a 2D drawing and a 3D model, choose one and write down why.
-3. Vibe code the visual Pepper, and write down my prompts, my mistakes and what I changed myself.
-4. Add three movements and connect an AI service for the answers.
-5. Keep earlier and later versions on GitHub and a short learning log every week.
-6. Explain the code to my supervisor and make a change when asked.
+1. By 4 December, ask a nurse for 3 things they need and write them down.
+2. By 11 December, choose 3D or 2D, check the licence and write down why.
+3. Write the 20 spoken test sentences before I build the voice part.
+4. Build one feature at a time with AI, and test it.
+5. Write down what I asked the AI, what broke and what I fixed.
+6. Save every version on GitHub and add a log entry each week.
 
 ---
 
 ## 4. Who or what do you need?
 
 **People:**
-My supervisor Bob, for approval and feedback. Arianne, for access to Pepper. The intern working on a similar project, for advice. My group, to agree which part is mine.
+Bob, a nurse, Arianne, the intern and my group.
 
 **Tools & software:**
-Claude Code or Lovable, an AI service with a free tier, a web host, GitHub.
+Claude Code or Lovable, Three.js (for 3D), a free AI service, a web host and GitHub.
 
 **Data & resources:**
-My notes and photos of Pepper (only with permission), our group project plan.
+My notes on how the robot looks and moves.
 
 **Possible obstacles, and what I will do about them:**
-- A 3D robot may be too hard. I start with a simple 2D drawing that I make myself.
-- Pepper's official pictures and models belong to its maker. I draw my own version or use only files I am allowed to use.
-- An AI service can cost money or be offline. I choose a free tier and add a fixed reply for when it fails.
-- Group work does not count as my evidence. I keep my own commits and log.
+
+- 3D might not be allowed, too hard or too slow. Then I use 2D and explain why.
+- The browser's voice tool might send audio to another company. I check that and tell people before they talk.
+- I save no camera or voice recordings.
 
 ---
 
 ## 5. Timeline
 
-**Start date:** Monday 30 November 2026 (after approval)
+**Start date:** 30 November 2026, or the day Bob approves if that is later
 
-**Target completion date:** Friday 15 January 2027 (report and video due Monday 18 January)
+**Target completion date:** 8 January 2027
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 | Visual Pepper is on a web page | 11 Dec 2026 |
-| 2 | Three movements work | 18 Dec 2026 |
-| 3 | AI answers work on a public link | 8 Jan 2027 |
-| 4 | Explaining test with a requested change | 15 Jan 2027 |
+| 1 | Diana shows on the website and does 3 movements | 11 Dec 2026 |
+| 2 | Voice and typing work in English and Dutch | 18 Dec 2026 |
+| 3 | Camera, guide and all checks done | 8 Jan 2027 |
 
 ### Gantt chart
 
 ```mermaid
 gantt
-    title Learning Goal 1 - Visual Pepper on a website
+    title Goal 1 - Diana website
     dateFormat YYYY-MM-DD
     axisFormat %b %d
 
-    section Learn
-    Observe Pepper, choose 2D or 3D         :a1, 2026-11-30, 7d
-
-    section Build
-    Visual Pepper on a page                 :b1, 2026-12-07, 5d
-    Three movements                         :b2, 2026-12-14, 5d
-    AI answers and public link              :b3, 2027-01-04, 5d
-
-    section Finish
-    Explaining test and fixes               :c1, 2027-01-11, 5d
-    Report and video due                    :milestone, m1, 2027-01-18, 0d
+    Diana shows and moves      :a1, 2026-11-30, 12d
+    Voice and typing           :a2, 2026-12-14, 5d
+    Camera, guide and checks   :a3, 2027-01-04, 5d
 ```
 
 ---
@@ -94,5 +93,5 @@ gantt
 
 | Date | What I did | Where I am now |
 |---|---|---|
-| 2026-11-26 | Chose my first learning goals with help from an AI assistant | First draft |
-| 2026-11-29 | Changed this goal to a visual Pepper on a website for nurses | Plan is ready to discuss with my supervisor |
+| 2026-11-26 | Made my first goal drafts with AI help | Changed later |
+| 2026-11-30 | Did the 5 Whys and rewrote this goal with AI help | Waiting for Bob |
