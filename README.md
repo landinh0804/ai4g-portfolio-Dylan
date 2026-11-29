@@ -24,9 +24,9 @@ Each week folder holds the homework, the hackathon work and, where I presented, 
 ## Term 2
 
 - **Individual learning goals:** [Learning Goals](Term%201/Learning%20Goals/)
-  1. Code a robot with AI (Pepper and Chat Buddy)
-  2. Make Chat Buddy usable by everyone
-  3. Improve Chat Buddy so it helps more people
+  1. Build a visual Pepper robot on a website
+  2. Make it usable and easy to learn for nurses
+  3. Improve it from user tests so it helps more people
 - **Group project:** Chat Buddy, an AI companion on the Pepper robot for older people in care homes. It supports human contact and does not replace it.
 - **Weekly work:** [Term 2](Term%202/)
 
